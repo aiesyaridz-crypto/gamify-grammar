@@ -10,6 +10,7 @@
 [ext_resource type="Texture2D" uid="uid://bql2tff5muk6n" path="res://SuperRetroWorld_Farming/Characters/Characters/2.jpeg" id="7_r5lxa"]
 [ext_resource type="Texture2D" uid="uid://dt5vbawswtpom" path="res://SuperRetroWorld_Farming/Characters/Characters/3.jpeg" id="8_xg7iw"]
 [ext_resource type="Texture2D" uid="uid://b7yegngtyigm0" path="res://SuperRetroWorld_Farming/Characters/Characters/4.jpeg" id="9_803uw"]
+[ext_resource type="Texture2D" uid="uid://cqq3b3bv24fb0" path="res://avatar-removebg.png" id="11_r5lxa"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_hnacf"]
 texture = ExtResource("1_lgy3q")
@@ -10677,3 +10678,7 @@ texture = ExtResource("9_803uw")
 [node name="Player" parent="4" unique_id=238601355 instance=ExtResource("1_muser")]
 position = Vector2(-2589.372, -169.01408)
 scale = Vector2(0.36231884, 0.35211268)
+
+[node name="AvatarRemovebg" type="Sprite2D" parent="4" unique_id=245233378]
+position = Vector2(-1681.1594, 319.24884)
+texture = ExtResource("11_r5lxa")
