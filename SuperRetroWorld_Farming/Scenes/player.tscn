@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://como5j1d27rum"]
+
+[ext_resource type="Script" uid="uid://jj3wyqslpnsv" path="res://SuperRetroWorld_Farming/Scenes/player.gd" id="1_4dskx"]
+[ext_resource type="Texture2D" uid="uid://cqq3b3bv24fb0" path="res://avatar-removebg.png" id="1_oo7a5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5pflw"]
+size = Vector2(443, 298)
+
+[node name="Player" type="CharacterBody2D" unique_id=238601355]
+scale = Vector2(0.15, 0.15)
+motion_mode = 1
+script = ExtResource("1_4dskx")
+speed = 200.0
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1954441513]
+scale = Vector2(0.4, 0.4)
+texture = ExtResource("1_oo7a5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=73907520]
+position = Vector2(-4.7683716e-07, 60.000015)
+scale = Vector2(0.4, 0.4)
+shape = SubResource("RectangleShape2D_5pflw")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=280387623]
+scale = Vector2(0.4, 0.4)
+zoom = Vector2(3, 3)
