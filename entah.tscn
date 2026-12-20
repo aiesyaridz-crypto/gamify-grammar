@@ -1,0 +1,88 @@
+[gd_scene format=4 uid="uid://bh7rlc1p32ul8"]
+
+[ext_resource type="TileSet" uid="uid://m21v8yum2f4y" path="res://design/Tilesets/Super_Retro_Tilesets.tres" id="1_kujsy"]
+[ext_resource type="Script" uid="uid://b6y8301jag6ga" path="res://player.gd" id="2_wwmiv"]
+[ext_resource type="Texture2D" uid="uid://d3y1aj5db4nfn" path="res://design/Props/Houses/Sprites/house_01.png" id="3_wwmiv"]
+[ext_resource type="Script" uid="uid://cafbtucexqpat" path="res://pintu_rumah.gd" id="4_71qxp"]
+[ext_resource type="FontFile" uid="uid://0qxjkwa0scq4" path="res://press_start_2p/PressStart2P.ttf" id="4_vm6x1"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_vm6x1"]
+size = Vector2(16, 16)
+
+[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_x1bjn"]
+load_path = "res://.godot/imported/avatar-removebg.png-99e63f3ba3b3342c9d76e6f5a6593f7c.ctex"
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_71qxp"]
+size = Vector2(9, 8.000005)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_71qxp"]
+bg_color = Color(0, 0, 0, 1)
+corner_detail = 16
+
+[sub_resource type="LabelSettings" id="LabelSettings_sd1me"]
+font = ExtResource("4_vm6x1")
+font_size = 6
+outline_size = 4
+outline_color = Color(0, 0, 0, 1)
+
+[node name="Node2D" type="Node2D" unique_id=1985932102]
+
+[node name="TileMapLayer" type="TileMapLayer" parent="." unique_id=1982619477]
+tile_map_data = PackedByteArray("AAD8//z/BgAJABUAAAD8//3/BgAJABYAAAD9//z/BgAKABUAAAD9//3/BgAKABYAAAD8//7/BgAJABUAAAD8////BgAJABYAAAD9//7/BgAKABUAAAD9////BgAGABoAAAD+//7/BgAGABoAAAD+////AAASAB4AAAD///7/BgAKABUAAAD/////AAASAB4AAAD+/wAAAAASAB4AAAD+/wEABgAJABYAAAD//wAABgAKABUAAAD//wEABgAKABYAAAAAAAAABgAGABoAAAAAAAEAAAASAB4AAAABAAEABgAKABYAAAAAAP7/BgAJABUAAAAAAP//BgAJABYAAAABAP7/AAASAB4AAAABAP//AAAKABUAAAAAAPz/BgAJABUAAAAAAP3/BgAJABYAAAABAPz/BgAKABUAAAABAP3/AAAKABUAAAACAAAABgAJABUAAAACAAEAAAASAB4AAAADAAAABgAKABUAAAADAAEABgAKABYAAAD+//z/BgAJABUAAAD+//3/BgAJABYAAAD///z/BgAKABUAAAD///3/AAASAB4AAAACAP7/AAAKABUAAAACAP//AAAKABUAAAADAP7/AAAKABUAAAADAP//BgAKABYAAAACAPz/BgAJABUAAAACAP3/BgAGABoAAAADAPz/BgAKABUAAAADAP3/BgAKABYAAAD8/wAABgAJABUAAAD8/wEABgAJABYAAAD9/wAAAAASAB4AAAD9/wEABgAGABoAAAD8/wIABgAJABUAAAD8/wMAAAASAB4AAAD9/wIABgAKABUAAAD9/wMABgAKABYAAAD+/wIAAAASAB4AAAD+/wMABgAJABYAAAD//wIABgAKABUAAAD//wMABgAKABYAAAAAAAIABgAJABUAAAAAAAMABgAJABYAAAABAAIABgAGABoAAAABAAMABgAKABYAAAACAAIABgAJABUAAAACAAMABgAJABYAAAADAAIABgAKABUAAAADAAMABgAKABYAAAABAAAABgAKABUAAAA=")
+tile_set = ExtResource("1_kujsy")
+
+[node name="pintu rumah" type="Area2D" parent="." unique_id=1632509637]
+script = ExtResource("4_71qxp")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="pintu rumah" unique_id=927357581]
+position = Vector2(-8, -64)
+shape = SubResource("RectangleShape2D_vm6x1")
+
+[node name="House01" type="Sprite2D" parent="pintu rumah" unique_id=1849222836]
+position = Vector2(0, -88)
+scale = Vector2(0.99999994, 0.99999994)
+texture = ExtResource("3_wwmiv")
+
+[node name="player" type="CharacterBody2D" parent="." unique_id=1105114144]
+position = Vector2(-1.9073486e-06, -9.536743e-07)
+scale = Vector2(0.99999994, 0.99999994)
+script = ExtResource("2_wwmiv")
+
+[node name="AvatarRemovebg" type="Sprite2D" parent="player" unique_id=145523763]
+position = Vector2(2.861023e-06, 1.9073486e-06)
+scale = Vector2(0.05, 0.05)
+texture = SubResource("CompressedTexture2D_x1bjn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="player" unique_id=444633655]
+position = Vector2(2.861023e-06, 8.000001)
+scale = Vector2(0.9999994, 0.9999994)
+shape = SubResource("RectangleShape2D_71qxp")
+
+[node name="Camera2D" type="Camera2D" parent="player" unique_id=880699124]
+position = Vector2(-7.6293945e-06, 3.8146973e-06)
+zoom = Vector2(3, 3)
+position_smoothing_enabled = true
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=721429697]
+
+[node name="Label" type="Label" parent="." unique_id=846996524]
+anchors_preset = -1
+anchor_left = -0.135
+anchor_right = -0.135
+offset_left = -72.0
+offset_top = -80.0
+offset_right = -8.0
+offset_bottom = -72.0
+size_flags_stretch_ratio = 0.51
+theme_override_font_sizes/font_size = 16
+theme_override_styles/focus = SubResource("StyleBoxFlat_71qxp")
+text = "[E}enter"
+label_settings = SubResource("LabelSettings_sd1me")
+horizontal_alignment = 3
+vertical_alignment = 3
+uppercase = true
+minimum_font_size = 6
+maximum_font_size = 27
+
+[connection signal="body_entered" from="pintu rumah" to="pintu rumah" method="_on_body_entered"]
+[connection signal="body_exited" from="pintu rumah" to="pintu rumah" method="_on_body_exited"]
